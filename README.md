@@ -73,3 +73,14 @@ SMTP_PASS=dummy
 
 MONGODB_URI=mongodb://localhost:27017/hotel-booking
 PORT=5000
+## Start Frontend
+cd client
+npm install
+npm run dev
+
+## Autor
+
+**Hatim El Asri**  
+Bachelor of Science in Informatik  
+📧 [hatim.elasri.it@gmail.com](mailto:hatim.elasri.it@gmail.com)  
+🌐 [GitHub-Profil](https://github.com/hatimelasri)
